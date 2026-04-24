@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+    background-color: #f5f7fb;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* TITRE */
+h2 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* CARD ARTICLE */
+.article-card {
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    background: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.article-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* TITRE ARTICLE */
+.article-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2d3436;
+}
+
+/* TEXTE */
+.article-text {
+    color: #636e72;
+    font-size: 14px;
+}
+
+/* BADGE */
+.badge-custom {
+    background: #e0ecff;
+    color: #2d6cdf;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+/* BOUTON */
+.btn-primary {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
